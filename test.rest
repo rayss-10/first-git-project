@@ -1,0 +1,17 @@
+get https://jsonplaceholder.typicode.com/posts
+###
+get https://jsonplaceholder.typicode.com/posts/90
+###
+post https://jsonplaceholder.typicode.com/posts
+
+{
+    "userid" : 120,
+    "title" : "hellooooo"
+}
+###
+patch https://jsonplaceholder.typicode.com/posts/90
+content-type: application/json
+
+{
+    "title": "sanskriti"
+}
